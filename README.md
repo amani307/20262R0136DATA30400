@@ -38,7 +38,7 @@ pip install -r requirements.txt
 bash run_all.sh        # writes outputs/2024320307_final.csv (the submitted file)
 ```
 
-`run_all.sh` holds out the last 2,000 labeled queries for validation (`VAL=2000`, default), trains on the other 18,000, and uses gamma = 0.5. Roughly 2.5 GPU hours for the two bi-encoders, 35 minutes for the reranker, plus scoring.
+`run_all.sh` holds out the last 2,000 labeled queries for validation (`VAL=2000`, default), trains on the other 18,000, and uses gamma = 0.5. Each bi-encoder takes about 15 minutes to train and the reranker about 35 minutes; embedding and reranker scoring take additional time.
 
 Skip training and use the released checkpoints:
 
