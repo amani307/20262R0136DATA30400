@@ -41,6 +41,6 @@ SKIP_TRAIN=1 bash run_all.sh    # skip training; needs models/round1 and models/
 
 Pipeline steps (see `run_all.sh`): `mine_tfidf_negatives.py` -> `finetune.py --round 1` -> `mine_model_negatives.py` -> `finetune.py --round 2` -> `predict.py`.
 
-Trained checkpoints (too large for GitHub): **<ADD GOOGLE DRIVE LINK HERE>**. Download and unzip so that `models/round1` and `models/round2` exist.
+Trained checkpoints (too large for GitHub): **https://drive.google.com/file/d/1FVeZr1IzhKOvGm_rUhGWkHK7KYsx3sCm/view?usp=sharing**. Download and unzip so that `models/round1` and `models/round2` exist.
 
 Note: GPU kernels are not bit-wise deterministic, so a fresh run can differ from the submitted file by a small amount even with fixed seeds.
