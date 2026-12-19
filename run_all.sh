@@ -22,5 +22,5 @@ python src/rerank_score.py --val "$VAL"
 if [ "$VAL" = "0" ]; then
   python src/blend.py --val 0 --gamma "${GAMMA:?set GAMMA when VAL=0}"
 else
-  python src/blend.py --val "$VAL"
+  python src/blend.py --val "$VAL" --gamma "${GAMMA:-0.5}"
 fi
