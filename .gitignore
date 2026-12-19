@@ -1,0 +1,7 @@
+data/
+models/
+*.npy
+*.zip
+*.pt
+.ipynb_checkpoints/
+__pycache__/
