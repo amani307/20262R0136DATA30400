@@ -5,3 +5,7 @@ models/
 *.pt
 .ipynb_checkpoints/
 __pycache__/
+outputs/
+*.npz
+*.log
+nohup.out
