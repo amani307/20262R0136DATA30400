@@ -26,7 +26,7 @@ No external LLM API and no external data are used. Only the provided data is use
 | + cross-encoder reranker, gamma = 1 | 0.753 |
 | **+ cross-encoder reranker, gamma = 0.5 (final submission)** | **0.759** |
 
-The baselines are produced by `src/baselines.py`. The exploratory notebook is `DATA304_Final_Project.ipynb`. `src/case_study.py` prints success/failure examples locally.
+The baselines are produced by `src/baselines.py`. `src/case_study.py` prints success/failure examples locally.
 
 ## Reproduce
 
